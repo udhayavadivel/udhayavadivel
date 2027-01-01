@@ -17,42 +17,31 @@ I enjoy working with data analytics, machine learning, data visualization, and G
 - 🌱 Continuously learning and improving my technical skills
 - 🎯 Looking for entry-level opportunities in Data Analytics, Data Science, Python, and AI.
 
----
 
-### 🛠️ Technical Skills
 
-**Programming Languages**
-- Python
-- SQL
+## 🛠️ Tech Stack & Tools
 
-**Data Analytics & Visualization**
-- Microsoft Excel
-- Tableau
-- Power BI
-- Pandas
-- NumPy
-- Matplotlib
+### Programming
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 
-**Machine Learning**
-- Scikit-learn
-- Regression
-- Classification
-- Decision Trees
-- Random Forest
-- Model Evaluation
+### Data Analytics
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
+![Tableau](https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white)
 
-**Generative AI & Development**
-- AI API Integration
-- Flask
-- HTML
-- CSS
-- JavaScript
+### Machine Learning & AI
+![Scikit Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
+![Generative AI](https://img.shields.io/badge/Generative_AI-8A2BE2?style=for-the-badge)
+![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
 
-**Tools**
-- Git
-- GitHub
-- VS Code
-- Jupyter Notebook
+### Tools
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
 
 ---
 
