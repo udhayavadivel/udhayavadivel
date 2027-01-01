@@ -1,62 +1,99 @@
-## Hi there 👋
-### Hey there, I'm Udhayakumar 👋
+# 👋 Hi, I'm Udhayakumar!
 
-**Data Analyst | Data Science | Python | Generative AI**  
-Entry-level data analytics and data science candidate with a B.Sc. in Computer Technology, focused on turning raw data into clear insights, interactive dashboards, and practical, data-driven solutions.
+### Data Analyst | Aspiring Data Scientist | Python Developer | Generative AI Enthusiast
 
-- 🔭 **Currently working on:** **Shopify E-Commerce Sales Analysis** (Capstone Project) — analyzing sales performance and building interactive dashboards using Microsoft Excel & Power BI
-- 🌱 **Currently sharpening:** Data Analytics, Statistics for Data Science, Machine Learning, and Generative AI
-- 💬 **Ask me about:** Python, SQL (MySQL), Power BI, Pandas, NumPy, Scikit-learn, and AI Chatbot Development
-- 📫 **Reach me:** [LinkedIn](https://linkedin.com/in/udhayakumar-p-663a59438) · [Email](mailto:udhayavadivel0801@gmail.com)
+I'm a Computer Technology graduate passionate about transforming raw data into meaningful insights and building intelligent applications.
+
+I enjoy working with data analytics, machine learning, data visualization, and Generative AI.
 
 ---
 
-### 🛠️ Tech Stack & Tools
+### 🚀 About Me
 
-**Languages & Databases**  
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-
-**Data Analysis & Visualization**  
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
-![Microsoft Excel](https://img.shields.io/badge/Microsoft%20Excel-217346?style=flat-square&logo=microsoftexcel&logoColor=white)
-![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logo=powerbi&logoColor=black)
-
-**Machine Learning & GenAI Development**  
-![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-
-**Tools & Platforms**  
-![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
+- 🎓 B.Sc. Computer Technology Graduate (2021)
+- 📊 Interested in Data Analytics and Data Science
+- 🤖 Exploring Machine Learning and Generative AI
+- 💻 Building practical projects using Python and analytics tools
+- 🌱 Continuously learning and improving my technical skills
+- 🎯 Looking for entry-level opportunities in Data Analytics, Data Science, Python, and AI.
 
 ---
 
-### 🚀 Featured Projects
+### 🛠️ Technical Skills
 
-- **[AI Chatbot Web Application](https://aichatbot-2ybn-11494ue1p-udhaya8.vercel.app)** — Built a web-based AI chatbot using Python, Flask, and AI API integration with an HTML/CSS/JS frontend, deployed live on Vercel.
-- **[House Price Prediction | Machine Learning](https://github.com/udhayavadivel/House-Price-Prediction)** — Developed a Python-based ML portfolio project focused on predicting house prices from property data using regression and data analysis workflows.
-- **[Shopify E-Commerce Sales Analysis | Capstone Project](https://github.com/udhayavadivel)** — *(In Progress)* Preparing e-commerce sales data, analyzing performance, and designing interactive Power BI & Excel dashboards to communicate business insights.
+**Programming Languages**
+- Python
+- SQL
+
+**Data Analytics & Visualization**
+- Microsoft Excel
+- Tableau
+- Power BI
+- Pandas
+- NumPy
+- Matplotlib
+
+**Machine Learning**
+- Scikit-learn
+- Regression
+- Classification
+- Decision Trees
+- Random Forest
+- Model Evaluation
+
+**Generative AI & Development**
+- AI API Integration
+- Flask
+- HTML
+- CSS
+- JavaScript
+
+**Tools**
+- Git
+- GitHub
+- VS Code
+- Jupyter Notebook
 
 ---
 
-### 📊 GitHub Stats
+### 📌 Featured Projects
 
-<p align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=udhayavadivel&show_icons=true&theme=tokyonight&hide_border=true" height="150" alt="GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=udhayavadivel&layout=compact&theme=tokyonight&hide_border=true" height="150" alt="Top Languages" />
-</p>
+**1. 🏠 House Price Prediction**
+- Machine learning project using Python.
+- Explores housing data and regression algorithms.
+- Includes data preprocessing and model evaluation.
+
+🔗 [View Project](https://github.com/udhayavadivel/House-Price-Prediction)
+
+**2. 🤖 AI Chatbot Web Application**
+- Developed a web-based AI chatbot.
+- Built using Python, Flask, HTML, CSS and JavaScript.
+- Deployed using Vercel.
+
+🔗 [Live Demo](https://aichatbot-2ybn-ll494ue1p-udhaya8.vercel.app)
+
+**3. 🛒 Shopify E-Commerce Sales Analysis**
+- Capstone project focused on e-commerce sales analytics.
+- Analyzing sales performance and business trends.
+- Building interactive dashboards using Tableau.
+
+🔗 Project repository: Coming soon.
 
 ---
 
-### 🎯 Career Objective
-Seeking an entry-level opportunity in **Data Analytics** or **Data Science** where I can apply my technical foundation, contribute to real-world projects, and continue developing practical skills.
-```[cite: 2]
+### 📊 GitHub Statistics
 
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=udhayavadivel&show_icons=true&theme=tokyonight)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=udhayavadivel&layout=compact&theme=tokyonight)
+
+---
+
+### 🤝 Connect With Me
+
+- 💼 [LinkedIn](https://www.linkedin.com/in/udhayakumar-p-663a59438/)
+- 🐙 [GitHub](https://github.com/udhayavadivel)
+
+---
+
+⭐ *Building projects, learning continuously, and growing in Data Science and Generative AI.*
